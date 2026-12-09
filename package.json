@@ -1,0 +1,30 @@
+{
+  "name": "b31-alpha-quant-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server & Python SDK for B31 Alpha Intelligence: 3x NVIDIA A100 OmegaSharpeNetV7 quant signals (97 Crypto Perps, 30 Hyperliquid HIP-3 Stocks/Oil/Metals, 35 US ETFs), 47,594-wallet Hyperliquid Smart-Money Radar & B31 Cross-Chain Bridge quotes.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "b31-alpha-quant-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node test_alpha_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "hyperliquid",
+    "quant",
+    "crypto-signals",
+    "smart-money",
+    "hip3",
+    "cross-chain-bridge",
+    "trading-bot",
+    "claude-desktop",
+    "cursor"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
